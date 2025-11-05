@@ -1,0 +1,41 @@
+name: learnhub
+description: A Flutter app replicating LearnHub UI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_colorpicker: ^1.1.0
+  intl: ^0.18.0
+  shared_preferences: ^2.3.2
+  image_picker: ^1.0.4
+  http: ^1.1.0
+  firebase_core: ^3.7.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Georgia
+      fonts:
+        - asset: assets/fonts/Georgia.ttf
+
+    - family: Inter
+      fonts: 
+        - asset: assets/fonts/Inter-Regular.otf
+
+    - family: AppleGaramond
+      fonts: 
+        - asset: assets/fonts/AppleGaramond-Italic.ttf
+
+  assets:
+    - assets/iconlh.png
+    
+  

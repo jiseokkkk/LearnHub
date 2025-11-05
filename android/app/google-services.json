@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311410261433",
+    "project_id": "learnhub-5eb80",
+    "storage_bucket": "learnhub-5eb80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311410261433:android:5cf2fb884845b62f954a68",
+        "android_client_info": {
+          "package_name": "com.learn.hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtZNpC-PCDNwFmDzNuGbyOQozI0FliBuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
